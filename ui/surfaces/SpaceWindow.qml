@@ -1048,7 +1048,7 @@ Item {
 
             Text {
               width: parent.width
-              text: "Update the plugin with omarchy plugin update leweyse.omoide, then restart the shell."
+              text: "Update the plugin with omarchy plugin update adnan.omoide, then restart the shell."
               wrapMode: Text.WordWrap
               horizontalAlignment: Text.AlignHCenter
               color: Color.muted

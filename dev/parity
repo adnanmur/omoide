@@ -383,7 +383,7 @@ def write_shell(settings: dict):
         path = home / ".config/omarchy/shell.json"
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps({"bar": {"layout": {"right": [
-            {"id": "omarchy.clock"}, {"id": "leweyse.omoide", **settings}]}}}))
+            {"id": "omarchy.clock"}, {"id": "adnan.omoide", **settings}]}}}))
     return apply
 
 

@@ -5,7 +5,7 @@ description: Prepare a change for users: write the commit message, check what an
 
 # Release
 
-Users get a change through `omarchy plugin update leweyse.omoide`, a fast-forward pull, and see it after the next shell restart, which also rebuilds the CLI. Nothing else runs.
+Users get a change through `omarchy plugin update adnan.omoide`, a fast-forward pull, and see it after the next shell restart, which also rebuilds the CLI. Nothing else runs.
 
 ## Before a merge
 

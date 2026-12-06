@@ -7,7 +7,7 @@ import Quickshell.Io
 // Bar widgets are instantiated once per monitor, so anything that must exist
 // exactly once lives here instead: the IPC surface, the timer reconciliation,
 // the compose overlay, and the Space window. Widgets reach it through
-// bar.shell.serviceFor("leweyse.omoide").
+// bar.shell.serviceFor("adnan.omoide").
 Item {
   id: root
 

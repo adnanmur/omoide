@@ -20,7 +20,7 @@
 #include <stdbool.h>
 #include <stdint.h>
 
-#define PLUGIN_ID "leweyse.omoide"
+#define PLUGIN_ID "adnan.omoide"
 #define IPC_TARGET "omoide"
 #define GLYPH "\U000f0a37"   // nf-md-lightbulb_on_outline
 

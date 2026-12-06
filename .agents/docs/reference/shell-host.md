@@ -27,7 +27,7 @@ Read this before changing `manifest.json`, an entry point, the IPC handler, or a
 The shell scans the top-level directories of the user's plugins folder for a `manifest.json`, validates it, and loads a third-party plugin only when the user's `shell.json` references it; a bar placement counts. The manifest names two entry points, both under `ui/`. The host accepts an entry point in a subfolder and rejects one that is absolute or contains `..`:
 
 - **`ui/Service.qml`** is created once, with no parent, and kept across plugin reloads because the manifest sets `keepLoaded`. The host injects `omarchyPath`, `shell`, and `manifest` if the instance declares them. Anything that must exist once lives here: the IPC target, the CLI build, the index pull on `refresh`, reminder timers, and the loaders for the Space window, the compose overlay and settings.
-- **`ui/BarWidget.qml`** extends the host's `BarWidget` and is created once per monitor. It reaches the service through `bar.shell.serviceFor("leweyse.omoide")`, which returns only this plugin's own service, and writes its settings back through `bar.shell.updateEntryInline`.
+- **`ui/BarWidget.qml`** extends the host's `BarWidget` and is created once per monitor. It reaches the service through `bar.shell.serviceFor("adnan.omoide")`, which returns only this plugin's own service, and writes its settings back through `bar.shell.updateEntryInline`.
 
 The host strips `__sourceDir` from a third-party manifest before handing it over. The plugin therefore resolves its own root from `Qt.resolvedUrl("..")` in `ui/Service.qml`, one level above the file, never from the manifest.
 

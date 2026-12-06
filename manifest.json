@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "id": "leweyse.omoide",
+  "id": "adnan.omoide",
   "name": "Omoide",
   "version": "0.6.0",
-  "author": "leweyse",
+  "author": "adnan",
   "license": "MIT",
   "description": "Capture a screenshot, note, or voice memo and let an agent turn it into a structured memory with reminders, events, and collections.",
   "kinds": [

@@ -80,7 +80,7 @@ bullet with a `+` and no alarm until you accept it.
 ## Install
 
 ```bash
-omarchy plugin add https://github.com/leweyse/omoide.git --enable
+omarchy plugin add https://github.com/adnanmur/omoide.git --enable
 ```
 
 It asks which bar section to put the icon in. The CLI is C, and there is no
@@ -89,11 +89,11 @@ loads the plugin, with the clang and libraries Omarchy already has, in a second
 or two. An update rebuilds it the same way. Screenshots need `grim` and `slurp`,
 OCR needs `tesseract`, dictation needs `voxtype` (`omarchy-voxtype-install`).
 
-To update, `omarchy plugin update leweyse.omoide`, then `omarchy restart
+To update, `omarchy plugin update adnan.omoide`, then `omarchy restart
 shell`. The shell rescans plugins on update but keeps rendering from its cached
 QML until it restarts, so without one you are still running the old version.
 
-To remove it, `omarchy plugin remove leweyse.omoide`. Your memories stay on
+To remove it, `omarchy plugin remove adnan.omoide`. Your memories stay on
 disk. Run `~/.cache/omoide/bin/omoide uninstall --purge` first if you want them
 gone with it.
 

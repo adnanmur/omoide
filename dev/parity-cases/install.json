@@ -5,14 +5,14 @@
     "argv": [
      "plugin",
      "enable",
-     "leweyse.omoide"
+     "adnan.omoide"
     ]
    },
    {
     "argv": [
      "bar",
      "put",
-     "leweyse.omoide",
+     "adnan.omoide",
      "--section",
      "right",
      "--after",

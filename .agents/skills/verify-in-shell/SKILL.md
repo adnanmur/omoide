@@ -21,7 +21,7 @@ Confirm the CLI the shell is using with `~/.cache/omoide/bin/omoide --version`. 
 
 ## 2. Read the log
 
-The shell writes a log per instance under `/run/user/$(id -u)/quickshell/by-id/`. Read the newest with `quickshell log -t 50 <file>`, or read the running shell's with `qs -p /usr/share/omarchy/shell log`; a bare `qs log` fails with "no default config". A plugin that fails to load logs `Plugin widget leweyse.omoide failed:` and shows nothing, and a failed CLI build also sends a critical notification.
+The shell writes a log per instance under `/run/user/$(id -u)/quickshell/by-id/`. Read the newest with `quickshell log -t 50 <file>`, or read the running shell's with `qs -p /usr/share/omarchy/shell log`; a bare `qs log` fails with "no default config". A plugin that fails to load logs `Plugin widget adnan.omoide failed:` and shows nothing, and a failed CLI build also sends a critical notification.
 
 `console.log` from a temporary `Timer` is the only way to read real geometry. Remove it before handing off.
 
